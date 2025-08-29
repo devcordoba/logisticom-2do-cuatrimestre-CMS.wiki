@@ -47,6 +47,6 @@ Instalación realizada por **Lanfranco Darel Caballero (dbm4x):**
 ---
 
 
-Instalación realizada por **Gonzalo (user github):**  
+Instalación realizada por **Gonzalo (Gonzalo-Quiroga):**  
 
-[Ver capturas de instalación y configuración](https://link)
+[Ver capturas de instalación y configuración](https://drive.google.com/drive/folders/1dH2C5nADRr1X_bPzXyP6yQocohPFSDil?usp=drive_link)
