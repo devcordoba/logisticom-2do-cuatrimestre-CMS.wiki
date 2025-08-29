@@ -50,3 +50,10 @@ Instalación realizada por **Lanfranco Darel Caballero (dbm4x):**
 Instalación realizada por **Gonzalo (Gonzalo-Quiroga):**  
 
 [Ver capturas de instalación y configuración](https://drive.google.com/drive/folders/1dH2C5nADRr1X_bPzXyP6yQocohPFSDil?usp=drive_link)
+
+---
+
+Instalación realizada por **Tomás Agustín Huespe (TeeMeeFe):**
+
+[Ver capturas de instalación y configuración](https://drive.google.com/drive/folders/1R1ibI8nIfoyaowv4IjGuCSDDxCxnrbIQ)
+
