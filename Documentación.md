@@ -18,9 +18,9 @@ El sitio estará organizado con las siguientes secciones y páginas principales:
 1. Home (Quiénes somos)  
 2. Presentación (Misión, Visión)  
 3. Integrantes
-   - Juan José → CV personal
-   - Lanfranco → CV personal
-   - Miembro 3 → CV personal
+   - Integrante 1 → CV personal
+   - Integrante 2 → CV personal
+   - ... etc
 4. Tecnologías
    - PHP → Descripción
    - WordPress → Descripción
