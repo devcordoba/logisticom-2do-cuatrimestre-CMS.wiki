@@ -42,4 +42,4 @@ El sitio estará organizado con las siguientes secciones y páginas principales:
 
 Instalación realizada por **Lanfranco Darel Caballero (dbm4x):**  
 
-[Ver capturas de instalación y configuración](https://drive.google.com/file/d/16u_EZY2jCRDQxcW-OHtYrZthnE2ZkHGt/view?usp=sharing)
+[Ver capturas de instalación y configuración](https://drive.google.com/drive/folders/1JbEwMPA7eIeisbXchNouviURDTFXLnkz?usp=sharing)
