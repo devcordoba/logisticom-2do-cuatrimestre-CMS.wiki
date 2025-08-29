@@ -43,3 +43,10 @@ El sitio estará organizado con las siguientes secciones y páginas principales:
 Instalación realizada por **Lanfranco Darel Caballero (dbm4x):**  
 
 [Ver capturas de instalación y configuración](https://drive.google.com/drive/folders/1xwrr6K7XY6b6S4Gn64q8YNyJuAm_xoHh?usp=sharing)
+
+---
+
+
+Instalación realizada por **Gonzalo (user github):**  
+
+[Ver capturas de instalación y configuración](https://link)
