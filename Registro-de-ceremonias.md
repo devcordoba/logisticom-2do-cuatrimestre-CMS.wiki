@@ -1,13 +1,13 @@
-# DevCórdoba Soluciones - Wiki del Proyecto SGC
+# Proyecto de Gestión de Contenidos con WordPress
 
-**Título del proyecto:** DevCórdoba Soluciones 
+**Título del proyecto:** DevCórdoba Soluciones portafolio 
  
-**Objetivo:** Desarrollar un sitio web tipo profesional utilizando WordPress, mostrando el portafolio, servicios y experiencia del equipo, además de agregar una tiende e-commerce y el contacto.  
+**Objetivo:** Desarrollar un sitio web tipo profesional utilizando WordPress, mostrando el portafolio, servicios y experiencia del equipo, además de agregar una tiende E-commerce y un formulario de contacto.  
 
 **Descripción:**  
 Plataforma web corporativa que permite presentar:  
 - Tecnologías que domina el equipo  
-- Proyectos académicos y experiencia laboral  
+- Experiencia laboral (Proyectos académicos) 
 - Productos o servicios ofrecidos  
 - Información de contacto  
 - Perfil de cada integrante del equipo  
@@ -44,7 +44,7 @@ Plataforma web corporativa que permite presentar:
 - Pantalla del **login con el usuario creado**.  
 - Vista del **sitio como visitante**.  
 
-Para más detalles, consultar el apartado [Documentación](https://github.com/devcordoba/logisticom-2do-cuatrimestre-CMS/wiki/Documentaci%C3%B3n).
+Consultar la evidencia en el apartado [Documentación](https://github.com/devcordoba/logisticom-2do-cuatrimestre-CMS/wiki/Documentaci%C3%B3n).
 
 
 ---
@@ -65,11 +65,9 @@ Para más detalles, consultar el apartado [Documentación](https://github.com/de
 
 ### Contacto
 - Formulario de contacto  
-- E-mail del equipo  
 - Redes sociales  
-- Web institucional  
 
-### Tienda WooCommerce (opcional)
+### Tienda WooCommerce
 - 3 productos o servicios de la empresa  
 
 ---
