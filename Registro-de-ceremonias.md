@@ -2,7 +2,7 @@
 
 **Título del proyecto:** DevCórdoba Soluciones 
  
-**Objetivo:** Desarrollar un sitio web tipo profesional para el equipo "DevCórdoba Soluciones" utilizando WordPress, mostrando el portafolio, servicios y experiencia del equipo.  
+**Objetivo:** Desarrollar un sitio web tipo profesional utilizando WordPress, mostrando el portafolio, servicios y experiencia del equipo, además de agregar una tiende e-commerce y el contacto.  
 
 **Descripción:**  
 Plataforma web corporativa que permite presentar:  
@@ -19,7 +19,7 @@ Plataforma web corporativa que permite presentar:
 - **Tecnologías**: Subpáginas explicativas por cada tecnología  
 - **Experiencia laboral**: Blog categoría "Experiencia", mínimo 3 entradas  
 - **Contacto**: Formulario de contacto, correo, web, redes sociales  
-- **Tienda virtual** (opcional): 3 productos o servicios  
+- **Tienda virtual**: 3 productos o servicios  
 
 **Responsabilidades del equipo:**  
 - Cada integrante creó su usuario administrador con formato `[primera letra del nombre][apellido]`  
