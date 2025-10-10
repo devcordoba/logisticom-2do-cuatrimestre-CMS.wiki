@@ -1,7 +1,7 @@
 # DevCórdoba Soluciones - Wiki del Proyecto SGC
 
-## 1. Documentación del Proyecto
-**Título del proyecto:** DevCórdoba Soluciones  
+**Título del proyecto:** DevCórdoba Soluciones 
+ 
 **Objetivo:** Desarrollar un sitio web tipo profesional para el equipo "DevCórdoba Soluciones" utilizando WordPress, mostrando el portafolio, servicios y experiencia del equipo.  
 
 **Descripción:**  
@@ -25,6 +25,7 @@ Plataforma web corporativa que permite presentar:
 - Cada integrante creó su usuario administrador con formato `[primera letra del nombre][apellido]`  
 - Cada CV individual fue publicado con su propio usuario  
 
+
 ---
 
 ## 2. Instrucciones de Instalación y Uso
@@ -36,11 +37,15 @@ Plataforma web corporativa que permite presentar:
    - Contraseña segura  
 5. Acceder al panel de administración: `http://localhost/wp-admin`  
 
-**Evidencias de instalación por cada integrante:**  
-- Captura de XAMPP abierto  
-- Pantalla de datos de instalación  
-- Pantalla de login con usuario creado  
-- Vista del sitio como visitante  
+## Evidencias de instalación por cada integrante
+
+- Captura de **XAMPP en funcionamiento**.  
+- Pantalla mostrando los **datos de instalación**.  
+- Pantalla del **login con el usuario creado**.  
+- Vista del **sitio como visitante**.  
+
+Para más detalles, consultar el apartado [Documentación](https://github.com/devcordoba/logisticom-2do-cuatrimestre-CMS/wiki/Documentaci%C3%B3n).
+
 
 ---
 
@@ -79,28 +84,30 @@ Plataforma web corporativa que permite presentar:
 ---
 
 ## 5. Documentos Finales
-- **Documento ABP final:** [Enlace a Drive / PDF]  
-- **Poster del proyecto:** [Enlace a Drive / PDF]  
+- **Documento ABP final:** En edición ...
+- **Poster del proyecto:** En edición ...
 
 ---
-
 ## 6. Enlaces de Entrega Final
-1. **Repositorio GitHub SGC** (Wiki y README actualizado)  
-2. **Sitio WordPress publicado** (InfinityFree u otro hosting)  
-3. **Poster del proyecto**  
-4. **Documento ABP grupal**  
+
+1. **Sitio WordPress:**  
+   - https://devcordoba.ddns.net - [Sitio principal](https://devcordoba.ddns.net)  
+   - https://devcordoba.infinityfree.me - [Mirror](https://devcordoba.infinityfree.me/)  
+
+
+2. **Repositorio GitHub SGC:**  
+   - [GitHub](https://github.com/devcordoba/logisticom-2do-cuatrimestre-CMS/)
+
+3. **Poster del proyecto:**  
+   - En edición...
+
+4. **Documento ABP grupal:**  
+   - En edición...
+
 
 ---
 
 ## 7. Licencia y Contribución
 - Licencia: GNU  
-
----
-
-## 8. Recursos
-- [Wiki del proyecto](https://github.com/devcordoba/logisticom-2do-cuatrimestre-CMS/wiki)  
-- Herramientas Markdown:  
-  - [Markdown Live Preview](https://markdownlivepreview.com/)  
-  - [Readme.so](https://readme.so/es)  
 
 ---
