@@ -26,7 +26,8 @@ El sitio estará organizado con las siguientes secciones y páginas principales:
    - WordPress → Descripción
    - MySQL → Descripción
 5. Experiencia laboral  
-6. Contacto (E-mail, web, redes sociales)
+   - Entradas de blog, categorias y tags para entradas.
+6. Contacto (Formulario de contacto y redes sociales)
 
 ---
 
@@ -35,6 +36,12 @@ El sitio estará organizado con las siguientes secciones y páginas principales:
 | Miembro                     | Rol / Tareas                                                   |
 |------------------------------|---------------------------------------------------------------|
 | Todos                        | Instalación de WordPress, configuración del entorno local     |
+| Todos                        | Generar una página que contenga su CV                         |
+| Lanfranco Darel Caballero    | Scrum Master                                                  |
+| Gonzalo N. Quiroga           | Product Owner / Developer                                     |
+| Tomás A. Huespe |            | Developer                                                     |
+| Verónica A. Gagliardi        | Developer                                                     |
+| Ángel N. Rivero              | Developer                                                     |
 
 ---
 
