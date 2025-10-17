@@ -97,10 +97,10 @@ Consultar la evidencia en el apartado [Documentación](https://github.com/devcor
    - [GitHub](https://github.com/devcordoba/logisticom-2do-cuatrimestre-CMS/)
 
 3. **Poster del proyecto:**  
-   - En edición...
+   - [Link a Poster](https://drive.google.com/drive/folders/1mCIi8-6uufBu_2pBoOb0M2C6A-UK0IXn)
 
 4. **Documento ABP grupal:**  
-   - En edición...
+   - [Link a ABP](https://docs.google.com/document/d/1ZhK-kNRNUN1S1DzjeuX0OzcDYCCFOpWx9uUy0TPNnaQ/edit?tab=t.0)
 
 
 ---
