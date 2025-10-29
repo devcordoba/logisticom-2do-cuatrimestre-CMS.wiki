@@ -20,6 +20,4 @@ La plataforma busca **facilitar la presentación profesional del equipo, sus cap
 - **Tomás A. Huespe** – Developer  
 - **Verónica A. Gagliardi** – Developer  
 - **Gonzalo N. Quiroga** – Product Owner / Developer  
-- **Ángel N. Rivero** – Developer  
-
-> Cada integrante creó su usuario administrador y subió su CV individual al submenú de Integrantes.
+- **Ángel N. Rivero** – Developer 
